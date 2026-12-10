@@ -23,6 +23,15 @@ names, credentials or internal URLs in anything committed here.
 A change to the rules updates all three: RULES.md, the audit, the migration
 guide.
 
+## Requests waiting
+
+Design requests wait in the Design System backlog until someone accepts
+them: things apps, pages and one-off sessions needed that this system
+didn't have. An app with its own repo may also keep them in
+`src/styles/ds-candidates.css` meanwhile (RULES.md rule 3). Before
+starting design-system work, check the backlog for Requested items that
+touch the same component, and say which ones the change covers.
+
 ## What ships, and where it lives
 
 | Layer | Where | When |
